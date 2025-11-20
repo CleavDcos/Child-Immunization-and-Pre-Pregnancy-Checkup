@@ -1,0 +1,17 @@
+.container-scroll-wrapper {
+  perspective: 1000px;
+  overflow: hidden;
+}
+
+.container-scroll-inner {
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease-out;
+}
+
+.scroll-card {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-card:hover {
+  transform: translateY(-4px);
+}

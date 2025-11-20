@@ -1,0 +1,25 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield outline -->
+  <path d="M60 10 L95 25 L95 55 Q95 85 60 110 Q25 85 25 55 L25 25 Z" 
+        stroke="#22d3ee" 
+        stroke-width="3" 
+        fill="none"/>
+  
+  <!-- Baby silhouette -->
+  <circle cx="60" cy="45" r="8" fill="#22d3ee"/>
+  <path d="M60 55 Q50 60 50 70 L50 80 L55 80 L55 70 Q55 65 60 63 Q65 65 65 70 L65 80 L70 80 L70 70 Q70 60 60 55 Z" 
+        fill="#22d3ee"/>
+  
+  <!-- Small syringe outline -->
+  <g transform="translate(75, 70)">
+    <rect x="0" y="0" width="3" height="15" fill="#10b981" rx="1"/>
+    <rect x="-2" y="15" width="7" height="8" fill="none" stroke="#10b981" stroke-width="1.5" rx="1"/>
+    <line x1="1.5" y1="23" x2="1.5" y2="28" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Plus sign for medical context -->
+  <g transform="translate(35, 72)">
+    <rect x="4" y="0" width="2" height="10" fill="#10b981" rx="1"/>
+    <rect x="0" y="4" width="10" height="2" fill="#10b981" rx="1"/>
+  </g>
+</svg>
